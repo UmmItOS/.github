@@ -1,49 +1,66 @@
-# UmmItOS
-
 <p align="center">
-  <a href="https://github.com/UmmItOS/UmmItOS/releases"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/UmmItOS/UmmItOS?style=for-the-badge&logo=linux&logoColor=white&label=Version&color=7c3aed"></a>
-  <a href="https://github.com/UmmItOS/UmmItOS/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-GPL--3.0-7c3aed?style=for-the-badge"></a>
-  <a href="https://www.archlinux.org/"><img alt="Arch Linux" src="https://img.shields.io/badge/Arch_Linux-1793d1?style=for-the-badge&logo=arch-linux&logoColor=white&label=Base"></a>
-  <a href="https://hyprland.org/"><img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-58e1ff?style=for-the-badge&logo=hyprland&logoColor=black&label=WM"></a>
+  <img src="https://raw.githubusercontent.com/UmmItOS/resources/main/UmmItOS-Icon.png" alt="UmmItOS logo" width="140">
 </p>
 
-**A streamlined Arch Linux distribution built around the Hyprland dynamic window manager.**
+<h1 align="center">UmmItOS</h1>
 
-UmmItOS provides a fully automated setup script that transforms a fresh Arch Linux (or Arch-based, e.g. EndeavourOS) installation into a polished Hyprland environment with a curated software stack, hardware auto-detection, and sensible defaults.
+<p align="center">
+  <b>An Arch Linux + Hyprland desktop from Hong Kong, with its own shell.</b>
+</p>
 
-## Highlights
+<p align="center">
+  <a href="https://github.com/UmmItOS/UmmItOS/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/UmmItOS/UmmItOS?style=for-the-badge&logo=linux&logoColor=white&label=Version&color=7c3aed"></a>
+  <a href="https://docs.ummit.dev"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.ummit.dev-7c3aed?style=for-the-badge"></a>
+  <a href="https://github.com/UmmItOS/UmmItOS/blob/master/LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/License-AGPL--3.0-7c3aed?style=for-the-badge"></a>
+  <a href="https://archlinux.org"><img alt="Base: Arch Linux" src="https://img.shields.io/badge/Arch_Linux-1793d1?style=for-the-badge&logo=arch-linux&logoColor=white&label=Base"></a>
+  <a href="https://hypr.land"><img alt="WM: Hyprland" src="https://img.shields.io/badge/Hyprland-58e1ff?style=for-the-badge&logo=hyprland&logoColor=black&label=WM"></a>
+</p>
 
-- **Quickshell desktop shell**: a single QML shell provides the bar, notifications, launcher, clipboard, wallpaper picker, dashboard, lock screen, Alt+Tab overview, screenshots, screen recording, QR scanner, settings panel and weather widget.
-- **Lua Hyprland config**: `hyprland.lua`.
-- **Matching login screen**: greetd with a QML greeter.
+UmmItOS is a terminal installer and a set of dotfiles that turn Arch Linux into a complete Hyprland desktop. The bar, launcher, notifications, lock screen and settings are all one shell, written in QML on [Quickshell](https://quickshell.org).
 
-> **Requirements:** Arch Linux or an Arch-based distro, an AMD GPU (NVIDIA is not supported), and a normal user account (don't run as root).
+## What you get
 
-## Quick Start
+- **One desktop shell**: bar, launcher, clipboard, notifications, dashboard, wallpaper picker, Alt+Tab switcher, lock screen and settings.
+- **Built-in tools**: screenshots with a gallery that can search the text inside them, screen recording, QR scanner, drawing on the screen, display setup and a health check.
+- **Three languages**: English, 廣東話 and 台灣華語.
+- **A matching login screen**: greetd with a QML greeter.
+- **Hyprland configured in Lua**, plus kitty, yazi, Neovim (NvChad) and zsh ready to use.
+
+## Install
+
+You need Arch Linux or an Arch-based distro such as EndeavourOS, a normal user account (not root), and an AMD or Intel GPU. Intel support is new and not yet tested on real hardware. NVIDIA is not supported.
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/UmmItOS/UmmItOS/main/setup.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/UmmItOS/UmmItOS/HEAD/setup.sh)
 ```
 
-Or clone it and run the menu yourself:
+<p align="center">
+  <img src="https://raw.githubusercontent.com/UmmItOS/website/master/public/docs-installer.png" alt="The installer's checklist: main packages, GPU packages, laptop packages, SF Pro font, oh-my-zsh, dotfiles and login screen" width="640">
+</p>
 
-```bash
-git clone --recursive https://github.com/UmmItOS/UmmItOS && cd UmmItOS && ./install-menu.sh
-```
+You choose which steps to run. The installer asks before it overwrites a config you already have, but it doesn't back it up, so save your own dotfiles first.
+
+Starting from an empty disk, or want full disk encryption? Follow the [installation guide](https://docs.ummit.dev/docs/Installation).
+
+## First keys to know
+
+| Keys | Action |
+|---|---|
+| <kbd>Super</kbd> + <kbd>/</kbd> | Show every shortcut |
+| <kbd>Super</kbd> + <kbd>Enter</kbd> | Launcher |
+| <kbd>Super</kbd> + <kbd>T</kbd> | Terminal |
+| <kbd>Super</kbd> + <kbd>C</kbd> | Close window |
+| <kbd>Super</kbd> + <kbd>X</kbd> | Session menu |
 
 ## Repositories
 
-| Repository | Description |
+| Repository | What it holds |
 |---|---|
-| [UmmItOS/UmmItOS](https://github.com/UmmItOS/UmmItOS) | Installer, dotfiles, and the Quickshell desktop shell |
-| [UmmItOS/wallpaper](https://github.com/UmmItOS/wallpaper) | Wallpapers bundled with UmmItOS |
-| [UmmItOS/www](https://github.com/UmmItOS/www) | Official documentation website |
-| [UmmItOS/.github](https://github.com/UmmItOS/.github) | Organization profile and community health files |
+| [UmmItOS](https://github.com/UmmItOS/UmmItOS) | The installer, the dotfiles and the desktop shell |
+| [website](https://github.com/UmmItOS/website) | Source of [docs.ummit.dev](https://docs.ummit.dev) |
+| [packages](https://github.com/UmmItOS/packages) | PKGBUILDs for security tools |
+| [apple-font](https://github.com/UmmItOS/apple-font) | Installs Apple's SF Pro font from Apple's own server |
+| [wallpaper](https://github.com/UmmItOS/wallpaper) | Wallpaper archive |
+| [resources](https://github.com/UmmItOS/resources) | Logo and icons |
 
-## Documentation
-
-Full installation guides and configuration references are available at the [official documentation site](https://docs.ummit.dev/).
-
-## License
-
-[GPL-3.0](https://github.com/UmmItOS/UmmItOS/blob/main/LICENSE)
+Found a bug or want to help? [Open an issue](https://github.com/UmmItOS/UmmItOS/issues) or read the [contributing guidelines](https://github.com/UmmItOS/UmmItOS/blob/master/DOCS/CONTRIBUTING.md).
