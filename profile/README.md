@@ -6,9 +6,7 @@
 
 <p align="center">An Arch Linux + Hyprland desktop from Hong Kong, with its own shell.</p>
 
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/UmmItOS/UmmItOS/HEAD/setup.sh)
-```
+Install instructions are on [our website](https://docs.ummit.dev/docs/Installation).
 
 Needs an Arch-based system, a non-root user and an AMD or Intel GPU. NVIDIA is not supported. Save your own dotfiles first.
 

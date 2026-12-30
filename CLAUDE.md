@@ -27,10 +27,10 @@ The README describes other repos, so it goes stale when they change:
 - **Requirements and installer behaviour**: `UmmItOS/UmmItOS`, default branch `master`. Its `CLAUDE.md` covers the design.
 - **Logo**: loaded by raw URL from `UmmItOS/resources` (`main`). Moving the file or renaming the branch there breaks the profile.
 
-Keep the install command as `bash <(curl ...)`. `setup.sh` reads its Y/N answers from stdin, so `curl ... | bash` breaks the prompts.
+Don't put an install command in the README. It links to the website's installation page instead.
 
 ## Style
 
-- Keep the README minimal: logo, one-line description, install command, requirements and links. Features, keys and screenshots belong in https://docs.ummit.dev.
+- Keep the README minimal: logo, one-line description, install link, requirements and links. Features, keys and screenshots belong in https://docs.ummit.dev.
 - Keep each `<a>...</a>` on one line. Whitespace inside the link shows up as a stray underline.
 - Commits follow Conventional Commits with a lowercase subject, such as `docs(profile): ...`.
