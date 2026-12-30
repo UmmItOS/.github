@@ -32,5 +32,5 @@ Don't put an install command in the README. It links to the website's installati
 ## Style
 
 - Keep the README minimal: logo, one-line description, install link, requirements and links. Features, keys and screenshots belong in https://docs.ummit.dev.
-- Keep each `<a>...</a>` on one line. Whitespace inside the link shows up as a stray underline.
+- Keep everything inside the centred `<div>`, with a blank line after the opening tag so Markdown still renders. The title is `###` because GitHub draws a line under `#` and `##`.
 - Commits follow Conventional Commits with a lowercase subject, such as `docs(profile): ...`.

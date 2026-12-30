@@ -1,18 +1,15 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/UmmItOS/resources/main/UmmItOS-Icon.png" alt="UmmItOS logo" width="96">
-</p>
+<div align="center">
 
-<h1 align="center">UmmItOS</h1>
+<img src="https://raw.githubusercontent.com/UmmItOS/resources/main/UmmItOS-Icon.png" alt="UmmItOS logo" width="120">
 
-<p align="center">An Arch Linux + Hyprland desktop from Hong Kong, with its own shell.</p>
+### UmmItOS
+
+An Arch Linux + Hyprland desktop from Hong Kong, with its own shell.
 
 Install instructions are on [our website](https://docs.ummit.dev/docs/Installation).
 
-Needs an Arch-based system, a non-root user and an AMD or Intel GPU. NVIDIA is not supported.
+[Docs](https://docs.ummit.dev) · [Source](https://github.com/UmmItOS/UmmItOS) · [Releases](https://github.com/UmmItOS/UmmItOS/releases) · [Issues](https://github.com/UmmItOS/UmmItOS/issues)
 
-<p align="center">
-  <a href="https://docs.ummit.dev">Docs</a> ·
-  <a href="https://github.com/UmmItOS/UmmItOS">Source</a> ·
-  <a href="https://github.com/UmmItOS/UmmItOS/releases">Releases</a> ·
-  <a href="https://github.com/UmmItOS/UmmItOS/issues">Issues</a>
-</p>
+<sub>Needs an Arch-based system, a non-root user and an AMD or Intel GPU. NVIDIA is not supported.</sub>
+
+</div>
